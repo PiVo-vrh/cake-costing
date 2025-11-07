@@ -1,0 +1,301 @@
+/* Основная цветовая схема */
+QMainWindow {
+    background-color: #f5f5f5;
+}
+
+/* Вкладки */
+QTabWidget::pane {
+    border: 1px solid #d0d0d0;
+    background: white;
+    border-radius: 5px;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background: #e0e0e0;
+    color: #333;
+    padding: 10px 20px;
+    margin-right: 2px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QTabBar::tab:selected {
+    background: white;
+    color: #2196F3;
+    border-bottom: 2px solid #2196F3;
+}
+
+QTabBar::tab:hover {
+    background: #f0f0f0;
+}
+
+/* Таблицы */
+QTableWidget {
+    border: 1px solid #d0d0d0;
+    border-radius: 5px;
+    background-color: white;
+    gridline-color: #e0e0e0;
+    selection-background-color: #E3F2FD;
+    selection-color: #1976D2;
+    font-size: 13px;
+}
+
+QTableWidget::item {
+    padding: 5px;
+}
+
+QTableWidget::item:selected {
+    background-color: #E3F2FD;
+    color: #1976D2;
+}
+
+QHeaderView::section {
+    background-color: #2196F3;
+    color: white;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QHeaderView::section:first {
+    border-top-left-radius: 5px;
+}
+
+QHeaderView::section:last {
+    border-top-right-radius: 5px;
+}
+
+/* Кнопки */
+QPushButton {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    min-width: 80px;
+}
+
+QPushButton:hover {
+    background-color: #1976D2;
+}
+
+QPushButton:pressed {
+    background-color: #0D47A1;
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    color: #666666;
+}
+
+/* Поля ввода */
+QLineEdit, QTextEdit, QDoubleSpinBox, QSpinBox {
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: white;
+    font-size: 13px;
+    selection-background-color: #E3F2FD;
+}
+
+QLineEdit:focus, QTextEdit:focus, QDoubleSpinBox:focus, QSpinBox:focus {
+    border: 2px solid #2196F3;
+    padding: 5px;
+}
+
+QLineEdit:hover, QTextEdit:hover, QDoubleSpinBox:hover, QSpinBox:hover {
+    border: 1px solid #b0b0b0;
+}
+
+/* Выпадающие списки */
+QComboBox {
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: white;
+    font-size: 13px;
+    min-width: 100px;
+}
+
+QComboBox:hover {
+    border: 1px solid #b0b0b0;
+}
+
+QComboBox:focus {
+    border: 2px solid #2196F3;
+    padding: 5px;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+    background-color: #2196F3;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 6px solid white;
+    width: 0;
+    height: 0;
+    margin-right: 5px;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    background-color: white;
+    selection-background-color: #E3F2FD;
+    selection-color: #1976D2;
+    padding: 2px;
+}
+
+/* Метки */
+QLabel {
+    color: #333;
+    font-size: 13px;
+}
+
+/* Группы */
+QGroupBox {
+    border: 2px solid #d0d0d0;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding-top: 15px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #555;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 5px;
+    background-color: white;
+    color: #2196F3;
+}
+
+/* Диалоги */
+QDialog {
+    background-color: #f5f5f5;
+}
+
+/* Формы */
+QFormLayout {
+    spacing: 10px;
+}
+
+/* Кнопки в диалогах */
+QDialogButtonBox QPushButton {
+    min-width: 70px;
+    padding: 6px 15px;
+}
+
+QDialogButtonBox QPushButton[text="OK"] {
+    background-color: #4CAF50;
+}
+
+QDialogButtonBox QPushButton[text="OK"]:hover {
+    background-color: #45a049;
+}
+
+QDialogButtonBox QPushButton[text="Cancel"] {
+    background-color: #f44336;
+}
+
+QDialogButtonBox QPushButton[text="Cancel"]:hover {
+    background-color: #da190b;
+}
+
+/* Строка состояния */
+QStatusBar {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+/* Полосы прокрутки */
+QScrollBar:vertical {
+    border: none;
+    background: #f0f0f0;
+    width: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background: #bdbdbd;
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #9e9e9e;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background: #f0f0f0;
+    height: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #bdbdbd;
+    border-radius: 6px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #9e9e9e;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* Текстовые области */
+QTextEdit {
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: white;
+    font-size: 13px;
+}
+
+QTextEdit:focus {
+    border: 2px solid #2196F3;
+    padding: 5px;
+}
+
+/* Разделители */
+QFrame[frameShape="4"] {
+    border-top: 1px solid #d0d0d0;
+    margin: 5px 0px;
+}
+
+/* Информационные сообщения */
+QMessageBox {
+    background-color: white;
+}
+
+QMessageBox QLabel {
+    font-size: 13px;
+    color: #333;
+}
+
+QMessageBox QPushButton {
+    min-width: 80px;
+}
+
